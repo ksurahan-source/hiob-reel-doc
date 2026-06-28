@@ -11,7 +11,7 @@
     "src"
   ],
   "scripts": {
-    "test": "node --experimental-strip-types --test src/__tests__/operations.test.ts src/__tests__/renderJobStateMachine.test.ts src/__tests__/animationEvaluator.test.ts"
+    "test": "node --experimental-strip-types --test src/__tests__/operations.test.ts src/__tests__/renderJobStateMachine.test.ts src/__tests__/animationEvaluator.test.ts src/__tests__/presetAnimation.test.ts"
   },
   "dependencies": {
     "zod": "^3.24.4"
