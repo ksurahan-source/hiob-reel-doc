@@ -1,17 +1,21 @@
 {
   "name": "@hiob/reel-doc",
-  "version": "0.1.0",
-  "private": true,
+  "version": "0.1.1",
   "type": "module",
   "main": "./src/index.ts",
   "exports": {
     ".": "./src/index.ts"
   },
-  "files": ["src"],
+  "files": [
+    "src"
+  ],
   "scripts": {
     "test": "node --experimental-strip-types --test src/__tests__/operations.test.ts src/__tests__/renderJobStateMachine.test.ts src/__tests__/animationEvaluator.test.ts src/__tests__/presetAnimation.test.ts"
   },
   "dependencies": {
     "zod": "^3.24.4"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
